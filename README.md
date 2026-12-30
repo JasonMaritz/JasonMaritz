@@ -7,8 +7,6 @@ Software Engineer III at EPI-USE Labs, with a BSc Hons in Computer Science.
 - **[Document Builder](https://www.epiuselabs.com/document-builder)** (team lead): a visual designer that turns live SAP HR data into finished documents, from employment contracts to compensation statements.
 - **[Query Manager](https://www.epiuselabs.com/query-manager-sap-successfactors-payroll-reporting)** (senior developer): live reporting across SAP and SuccessFactors HR and payroll data.
 
-Most of my work is on architecture and modernization.
-
 <!-- Personal projects go here -->
 
 ### Technologies
